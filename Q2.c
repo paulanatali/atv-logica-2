@@ -36,6 +36,9 @@ int main(){
             saldo = saldo-saque;
 
             break;
+
+            default:
+                printf("Não encontrado, digite novamente\n");
         }
 
     }while(op!=0);
